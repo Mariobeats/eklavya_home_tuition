@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "926585904160",
+    "project_id": "eklavya-home-tuition",
+    "storage_bucket": "eklavya-home-tuition.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:926585904160:android:6feccb220558d3ef797045",
+        "android_client_info": {
+          "package_name": "com.eklavya.hometuition.eklavya_home_tuition"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChOc1vtXx-wCNDqlLtmzvP2bfwrdDJSdI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
